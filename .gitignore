@@ -1,0 +1,9 @@
+node_modules/
+dist/
+source.zip
+*.log
+.env
+.env.*
+.vite/
+.DS_Store
+Thumbs.db
