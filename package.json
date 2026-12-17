@@ -1,0 +1,14 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "mobile": "node mobile.mjs",
+    "test": "node test.mjs && node contest.test.mjs && node trails.test.mjs && node traffic.test.mjs && node regression.test.mjs && node touch.test.mjs",
+    "build": "vite build --base=./ && node pack.js"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "vite": "6.4.3",
+    "fflate": "0.8.2"
+  }
+}
